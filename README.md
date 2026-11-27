@@ -10,7 +10,7 @@ Three agent skills for the gap between “the tests passed” and “this works 
 
 ## Try one
 
-From your project directory, install the compatibility skill for Claude Code:
+With Node.js 22.20 or later, run this command in your project directory to install the compatibility skill for Claude Code:
 
 ```sh
 npx --yes skills@1.8.1 add NetBr3ak/release-field-skills --skill check-upgrade-contract --agent claude-code --yes
